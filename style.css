@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, #1b1f3b, #2c3e6b);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #eef3ff;
+}
+
+.game-wrap {
+  width: min(960px, 100%);
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.hud strong {
+  color: #ffd23f;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 12, 30, 0.6);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.overlay h2 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.overlay p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.controls {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}

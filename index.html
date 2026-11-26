@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Side Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-wrap">
+    <h1>Side Runner</h1>
+
+    <div class="hud">
+      <span>Score: <strong id="score">0</strong></span>
+      <span>Lives: <strong id="lives">3</strong></span>
+    </div>
+
+    <div class="stage">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-text"></p>
+      </div>
+    </div>
+
+    <p class="controls">
+      Move: ← → or A / D · Jump: Space, ↑ or W · Stomp enemies from above · Collect coins and reach the flag
+    </p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
